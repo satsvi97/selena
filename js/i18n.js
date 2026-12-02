@@ -22,7 +22,7 @@ const I18N = {
     "cover.title": "Selena's Tavern",
     "cover.contactLabel": "Telegram",
     "cover.acc2": "Telegram-канал",
-    "cover.acc2.text": "Обновления, скриншоты и то, что ещё в работе — в канале <a href=\"https://t.me/selenatavern\" target=\"_blank\" rel=\"noopener noreferrer\">@selenatavern</a>.",
+    "cover.acc2.text": "Обновления, скриншоты и то, что ещё в работе — в канале <a href=\"https://t.me/selenastavern\" target=\"_blank\" rel=\"noopener noreferrer\">@selenastavern</a>.",
     "cover.acc3": "Избранное",
     "cover.acc3.text": "<a href=\"#themes\">Moonlit Tavern</a> — полная перерисовка интерфейса. <a href=\"https://github.com/satsvi97/devils-night-modes\" target=\"_blank\" rel=\"noopener noreferrer\">Devil's Night Modes</a> — шесть книжных режимов.",
 
@@ -139,7 +139,7 @@ const I18N = {
     "cover.title": "Selena's Tavern",
     "cover.contactLabel": "Telegram",
     "cover.acc2": "Telegram channel",
-    "cover.acc2.text": "Updates, screenshots and whatever is still in progress — in the channel <a href=\"https://t.me/selenatavern\" target=\"_blank\" rel=\"noopener noreferrer\">@selenatavern</a>.",
+    "cover.acc2.text": "Updates, screenshots and whatever is still in progress — in the channel <a href=\"https://t.me/selenastavern\" target=\"_blank\" rel=\"noopener noreferrer\">@selenastavern</a>.",
     "cover.acc3": "Featured",
     "cover.acc3.text": "<a href=\"#themes\">Moonlit Tavern</a> — a full interface repaint. <a href=\"https://github.com/satsvi97/devils-night-modes\" target=\"_blank\" rel=\"noopener noreferrer\">Devil's Night Modes</a> — six book-themed modes.",
 
@@ -256,7 +256,7 @@ const I18N = {
     "cover.title": "Selena's Tavern",
     "cover.contactLabel": "Telegram",
     "cover.acc2": "Телеграм-канал",
-    "cover.acc2.text": "Оновлення, скриншоти й те, що ще в роботі — у каналі <a href=\"https://t.me/selenatavern\" target=\"_blank\" rel=\"noopener noreferrer\">@selenatavern</a>.",
+    "cover.acc2.text": "Оновлення, скриншоти й те, що ще в роботі — у каналі <a href=\"https://t.me/selenastavern\" target=\"_blank\" rel=\"noopener noreferrer\">@selenastavern</a>.",
     "cover.acc3": "Обране",
     "cover.acc3.text": "<a href=\"#themes\">Moonlit Tavern</a> — повна перемальовка інтерфейсу. <a href=\"https://github.com/satsvi97/devils-night-modes\" target=\"_blank\" rel=\"noopener noreferrer\">Devil's Night Modes</a> — шість книжкових режимів.",
 
@@ -373,7 +373,7 @@ const I18N = {
     "cover.title": "Selena's Tavern",
     "cover.contactLabel": "Telegram",
     "cover.acc2": "Telegramkanal",
-    "cover.acc2.text": "Uppdateringar, skärmdumpar och allt som pågår — i kanalen <a href=\"https://t.me/selenatavern\" target=\"_blank\" rel=\"noopener noreferrer\">@selenatavern</a>.",
+    "cover.acc2.text": "Uppdateringar, skärmdumpar och allt som pågår — i kanalen <a href=\"https://t.me/selenastavern\" target=\"_blank\" rel=\"noopener noreferrer\">@selenastavern</a>.",
     "cover.acc3": "Utvalt",
     "cover.acc3.text": "<a href=\"#themes\">Moonlit Tavern</a> — en komplett omritning av gränssnittet. <a href=\"https://github.com/satsvi97/devils-night-modes\" target=\"_blank\" rel=\"noopener noreferrer\">Devil's Night Modes</a> — sex bokteman.",
 
