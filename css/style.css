@@ -1809,13 +1809,26 @@ body::after {
 
 /* картинка в собственной рамке, с отступом от края карточки */
 #themes-grid .card > img,
-#extensions-grid .card > img,
 #lorebooks-grid .card > img,
 #bots-grid .card > img {
     width: 100%;
     aspect-ratio: 4 / 3;
     object-fit: cover;
     object-position: center top;
+    margin: 0 0 16px;
+    border-radius: 12px;
+    border: 1px solid rgba(184, 184, 255, 0.16);
+    box-shadow: inset 0 0 60px rgba(0, 0, 0, 0.55);
+    background: rgba(10, 7, 18, 0.9);
+}
+
+/* обложки расширений не режем: показываем в родных пропорциях, высота по картинке */
+#extensions-grid .card > img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
+    object-position: center;
     margin: 0 0 16px;
     border-radius: 12px;
     border: 1px solid rgba(184, 184, 255, 0.16);
