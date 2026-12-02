@@ -265,35 +265,27 @@ code { background: rgba(180, 170, 255, 0.15); padding: 2px 6px; border-radius: 4
     #themes-grid .card {
         min-height: 0;
     }
-    /* расширения: одна высота на все карточки, длинный текст скроллится внутри.
-       Иначе карточка с картинкой выше соседней и сетка выглядит рваной */
+    /* расширения: одна высота на все карточки, а всё, что не влезло, крутится
+       внутри самой карточки. Картинки при этом остаются в натуральную величину */
     #extensions-grid .card {
-        height: 520px;
-        min-height: 0;
-        overflow: hidden;
-    }
-    #extensions-grid .ext-card > p {
+        height: 540px;
         min-height: 0;
         overflow-y: auto;
         scrollbar-width: thin;
         scrollbar-color: rgba(180, 170, 255, 0.4) transparent;
-        padding-right: 6px;
     }
-    #extensions-grid .ext-card > p::-webkit-scrollbar {
+    #extensions-grid .card::-webkit-scrollbar {
         width: 6px;
     }
-    #extensions-grid .ext-card > p::-webkit-scrollbar-thumb {
+    #extensions-grid .card::-webkit-scrollbar-thumb {
         background: rgba(180, 170, 255, 0.4);
         border-radius: 3px;
     }
 }
 
-/* Картинка карточки расширения — в одинаковой рамке, без обрезки */
-#extensions-grid .ext-card > img {
-    height: 190px;
-    width: 100%;
-    object-fit: contain;
-    background: rgba(0, 0, 0, 0.25);
+/* Карточка скроллится целиком, поэтому подсказка о прокрутке не должна прыгать */
+#extensions-grid .card > * {
+    flex-shrink: 0;
 }
 
 /* ====== ТЕГИ ====== */
