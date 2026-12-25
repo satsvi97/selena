@@ -26,7 +26,7 @@ const I18N = {
     "cover.acc2": "Telegram-канал",
     "cover.acc2.text": "Обновления, скриншоты и то, что ещё в работе — в канале <a href=\"https://t.me/selenastavern\" target=\"_blank\" rel=\"noopener noreferrer\">@selenastavern</a>.",
     "cover.acc3": "Избранное",
-    "cover.acc3.text": "<a href=\"#themes\">Moonlit Tavern</a> — полная перерисовка интерфейса. <a href=\"https://github.com/satsvi97/devils-night-modes\" target=\"_blank\" rel=\"noopener noreferrer\">Devil's Night Modes</a> — шесть книжных режимов.",
+    "cover.acc3.text": "<a href=\"#themes\">Run, little mouse...</a> — готический дарк-роман. <a href=\"https://github.com/satsvi97/devils-night-modes\" target=\"_blank\" rel=\"noopener noreferrer\">Devil's Night Modes</a> — шесть книжных режимов.",
 
     "about.text": "Привет! Я Селена — родом из Киева, а теперь живу на юге Швеции с псом Бруно и кошкой Луной. Уже пару лет увлекаюсь ИИ и ролевыми играми: делаю темы и расширения для SillyTavern, а скоро выпущу первое расширение. Мой мир — это луна, пустыня и пески времени: всё началось с ролевой по ACOTAR, а выросло в собственную космологию, мифологию и целый мир. Эстетика песка и луны ведёт к Илиону — древнему городу из моих историй. Здесь я делюсь темами, расширениями и ботами для Таверны. 🖤🌙",
 
@@ -147,7 +147,7 @@ const I18N = {
     "cover.acc2": "Telegram channel",
     "cover.acc2.text": "Updates, screenshots and whatever is still in progress — in the channel <a href=\"https://t.me/selenastavern\" target=\"_blank\" rel=\"noopener noreferrer\">@selenastavern</a>.",
     "cover.acc3": "Featured",
-    "cover.acc3.text": "<a href=\"#themes\">Moonlit Tavern</a> — a full interface repaint. <a href=\"https://github.com/satsvi97/devils-night-modes\" target=\"_blank\" rel=\"noopener noreferrer\">Devil's Night Modes</a> — six book-themed modes.",
+    "cover.acc3.text": "<a href=\"#themes\">Run, little mouse...</a> — a gothic dark romance. <a href=\"https://github.com/satsvi97/devils-night-modes\" target=\"_blank\" rel=\"noopener noreferrer\">Devil's Night Modes</a> — six book-themed modes.",
 
     "about.text": "Hi! I'm Selena — originally from Kyiv, now living in southern Sweden with my dog Bruno and cat Luna. I've been into AI and roleplay for a couple of years: I make themes and extensions for SillyTavern, and my first extension is coming soon. My world is moon, desert and sands of time: it began with an ACOTAR roleplay and grew into my own cosmology, mythology and a whole world. The sand-and-moon aesthetic leads to Ilion, an ancient city from my stories. Here I share my themes, extensions and bots for the Tavern. 🖤🌙",
 
@@ -268,7 +268,7 @@ const I18N = {
     "cover.acc2": "Телеграм-канал",
     "cover.acc2.text": "Оновлення, скриншоти й те, що ще в роботі — у каналі <a href=\"https://t.me/selenastavern\" target=\"_blank\" rel=\"noopener noreferrer\">@selenastavern</a>.",
     "cover.acc3": "Обране",
-    "cover.acc3.text": "<a href=\"#themes\">Moonlit Tavern</a> — повна перемальовка інтерфейсу. <a href=\"https://github.com/satsvi97/devils-night-modes\" target=\"_blank\" rel=\"noopener noreferrer\">Devil's Night Modes</a> — шість книжкових режимів.",
+    "cover.acc3.text": "<a href=\"#themes\">Run, little mouse...</a>. <a href=\"https://github.com/satsvi97/devils-night-modes\" target=\"_blank\" rel=\"noopener noreferrer\">Devil's Night Modes</a> — шість книжкових режимів.",
 
     "about.text": "Привіт! Я Селена — родом з Києва, а зараз живу на півдні Швеції з псом Бруно та кішкою Луною. Уже кілька років захоплююся ШІ та рольовими іграми: роблю теми й розширення для SillyTavern, а скоро випущу перше розширення. Мій світ — це місяць, пустеля й піски часу: усе почалося з рольової гри за ACOTAR, а виросло у власну космологію, міфологію та цілий світ. Естетика піску й місяця веде до Іліону — давнього міста з моїх історій. Тут я ділюся темами, розширеннями та ботами для Таверни. 🖤🌙",
 
@@ -389,7 +389,7 @@ const I18N = {
     "cover.acc2": "Telegramkanal",
     "cover.acc2.text": "Uppdateringar, skärmdumpar och allt som pågår — i kanalen <a href=\"https://t.me/selenastavern\" target=\"_blank\" rel=\"noopener noreferrer\">@selenastavern</a>.",
     "cover.acc3": "Utvalt",
-    "cover.acc3.text": "<a href=\"#themes\">Moonlit Tavern</a> — en komplett omritning av gränssnittet. <a href=\"https://github.com/satsvi97/devils-night-modes\" target=\"_blank\" rel=\"noopener noreferrer\">Devil's Night Modes</a> — sex bokteman.",
+    "cover.acc3.text": "<a href=\"#themes\">Run, little mouse...</a>. <a href=\"https://github.com/satsvi97/devils-night-modes\" target=\"_blank\" rel=\"noopener noreferrer\">Devil's Night Modes</a> — sex bokteman.",
 
     "about.text": "Hej! Jag är Selena — från Kyiv, nu bosatt i södra Sverige med min hund Bruno och katt Luna. Jag har varit inne på AI och rollspel i ett par år: jag gör teman och tillägg för SillyTavern, och mitt första tillägg släpps snart. Min värld är måne, öken och tidens sand: allt började med ett ACOTAR-rollspel och växte till min egen kosmologi, mytologi och en hel värld. Sandens och månens estetik leder till Ilion, en uråldrig stad från mina berättelser. Här delar jag mina teman, tillägg och botar för Tavernan. 🖤🌙",
 
