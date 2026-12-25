@@ -7,6 +7,8 @@
     <link rel="icon" type="image/png" sizes="64x64" href="img/favicon-64.png">
     <link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
     <meta name="theme-color" content="#0d0914">
+    <meta name="description" content="Selena's Tavern — темы, расширения, лорбуки и боты для SillyTavern. Лунный архив Селены: тёмное фэнтези, дарк-роман и уютная таверна.">
+    <link rel="preload" as="image" href="img/Jag.png" fetchpriority="high">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title data-i18n="page.index.title">Selena's Tavern | Эфирная Луна</title>
     
@@ -31,7 +33,7 @@
 
     <!-- Переключатель языка -->
     <div class="lang-switch" role="group" aria-label="Language">
-        <span class="lang-globe" aria-hidden="true">🌐</span>
+        <span class="lang-globe" aria-hidden="true">✦</span>
         <select id="lang-select" aria-label="Language">
             <option value="ru">Русский</option>
             <option value="en">English</option>
@@ -42,11 +44,11 @@
 
     <!-- Плавающая навигация справа -->
     <nav class="scroll-nav" aria-label="Навигация по страницам">
-        <a href="#about" class="scroll-nav__dot" data-label="Обо мне"></a>
-        <a href="#themes" class="scroll-nav__dot" data-label="Темы"></a>
-        <a href="#extensions" class="scroll-nav__dot" data-label="Расширения"></a>
-        <a href="#lorebooks" class="scroll-nav__dot" data-label="Лорбуки"></a>
-        <a href="#bots" class="scroll-nav__dot" data-label="Боты"></a>
+        <a href="#about" class="scroll-nav__dot" data-label="Обо мне" aria-label="Обо мне"></a>
+        <a href="#themes" class="scroll-nav__dot" data-label="Темы" aria-label="Темы"></a>
+        <a href="#extensions" class="scroll-nav__dot" data-label="Расширения" aria-label="Расширения"></a>
+        <a href="#lorebooks" class="scroll-nav__dot" data-label="Лорбуки" aria-label="Лорбуки"></a>
+        <a href="#bots" class="scroll-nav__dot" data-label="Боты" aria-label="Боты"></a>
     </nav>
 
     <div class="container">
@@ -62,6 +64,11 @@
                     <h1 class="cover__title" id="cover-title" data-i18n="cover.title">Мир, персонажи и хаос.</h1>
 
                     <p class="cover__intro" data-i18n="tagline">Погрузись в мир, где песок времени встречается с лунным светом.</p>
+                    <p class="cover__catalog" data-i18n="cover.catalog">Темы, расширения, лорбуки и боты для SillyTavern.</p>
+                    <div class="cover__actions">
+                        <a class="btn btn--primary" href="#themes" data-i18n="cover.cta">Смотреть каталог</a>
+                        <a class="btn btn--ghost" href="#extensions" data-i18n="nav.extensions">Мои Расширения</a>
+                    </div>
 
                     <p class="cover__contact">
                         <span data-i18n="cover.contactLabel">Telegram</span>:
@@ -70,7 +77,7 @@
                 </div>
 
                 <div class="cover__art">
-                    <img src="img/Jag.png" alt="Selena with Bruno the dog and Luna the cat" width="620" height="620">
+                    <img src="img/Jag.png" alt="Selena with Bruno the dog and Luna the cat" width="620" height="620" fetchpriority="high" decoding="async">
                 </div>
 
                 <aside class="cover__panel cover__panel--info">
@@ -132,11 +139,11 @@
         </section>
 
         <nav class="nav-menu nav-menu--tabs" aria-label="Разделы">
-            <a href="#themes" class="btn"><span aria-hidden="true">🎨</span> <span data-i18n="nav.themes">Мои Темы</span></a>
-            <a href="#extensions" class="btn"><span aria-hidden="true">⚙️</span> <span data-i18n="nav.extensions">Мои Расширения</span></a>
-            <a href="#lorebooks" class="btn"><span aria-hidden="true">📚</span> <span data-i18n="nav.lorebooks">Мои Лорбуки</span></a>
-            <a href="#bots" class="btn"><span aria-hidden="true">🤖</span> <span data-i18n="nav.bots">Мои Боты</span></a>
-            <a href="ilion.html" class="btn"><span aria-hidden="true">⏳</span> <span data-i18n="nav.ilion">Илион</span></a>
+            <a href="#themes" class="btn"><span aria-hidden="true">✦</span> <span data-i18n="nav.themes">Мои Темы</span></a>
+            <a href="#extensions" class="btn"><span aria-hidden="true">✦</span> <span data-i18n="nav.extensions">Мои Расширения</span></a>
+            <a href="#lorebooks" class="btn"><span aria-hidden="true">✦</span> <span data-i18n="nav.lorebooks">Мои Лорбуки</span></a>
+            <a href="#bots" class="btn"><span aria-hidden="true">✦</span> <span data-i18n="nav.bots">Мои Боты</span></a>
+            <a href="ilion.html" class="btn"><span aria-hidden="true">✦</span> <span data-i18n="nav.ilion">Илион</span></a>
         </nav>
 
         <div class="rule" aria-hidden="true"><span>✦</span></div>
@@ -144,7 +151,7 @@
         <main>
             <!-- ====== МОИ ТЕМЫ ====== -->
             <section id="themes" style="margin-top: 50px;">
-                <h2 style="text-align: center;"><span aria-hidden="true">🎨</span> <span data-i18n="themes.title">Мои Темы</span></h2>
+                <h2 style="text-align: center;"><span aria-hidden="true">✦</span> <span data-i18n="themes.title">Мои Темы</span></h2>
                 <p style="text-align: center; color: #b8b8ff; margin-bottom: 30px;" data-i18n="themes.subtitle">Темы оформления для SillyTavern — от тёмных фэнтези до уютных таверн.</p>
                 <div class="card-grid" id="themes-grid">
                     <div class="card theme-card" data-theme="run-little-mouse">
@@ -168,7 +175,7 @@
                             <span class="tag" data-i18n="tag.sillytavern">SillyTavern</span>
                         </div>
                         <div class="theme-actions">
-                            <a href="https://github.com/satsvi97/run-little-mouse/releases/latest/download/run-little-mouse.json" download="run-little-mouse.json" class="btn theme-download" data-i18n="btn.downloadJson">Скачать .json</a>
+                            <a href="https://github.com/satsvi97/run-little-mouse/releases/latest/download/run-little-mouse.json" download="run-little-mouse.json" class="btn btn--primary theme-download" data-i18n="btn.downloadJson">Скачать .json</a>
                             <a href="https://satsvi97.github.io/run-little-mouse/" target="_blank" rel="noopener noreferrer" class="btn" data-i18n="btn.themePage">Страница темы</a>
                         </div>
                     </div>
@@ -201,11 +208,11 @@
                         </div>
                         <div class="theme-actions">
                             <a href="https://github.com/satsvi97/devils-night-modes" target="_blank" rel="noopener noreferrer" class="btn" data-i18n="btn.github">GitHub</a>
-                            <button class="btn theme-install" data-copy="https://github.com/satsvi97/devils-night-modes" data-i18n="btn.copyLink">Скопировать ссылку</button>
+                            <button class="btn btn--primary theme-install" data-copy="https://github.com/satsvi97/devils-night-modes" data-i18n="btn.install">Установить</button>
                         </div>
                     </div>
                     <div class="card theme-card" data-theme="moonlit-tavern">
-                        <img src="themes/Moonlit%20Tavern1.jpg" alt="Moonlit Tavern — тема для SillyTavern" loading="lazy">
+                        <img src="img/theme-moonlit-1.jpg" alt="Moonlit Tavern — тема для SillyTavern, глубокий фиолетовый и золото" loading="lazy" decoding="async">
                         <div class="theme-emblem" aria-hidden="true">🌙⌛️✨🦂</div>
                         <h3>Moonlit Tavern</h3>
                         <p data-i18n="theme.moonlit.desc">Глубокий фиолетовый, золото, частицы лунного света. Полная перерисовка интерфейса.</p>
@@ -214,23 +221,24 @@
                             <span class="tag" data-i18n="tag.duotone">Duotone PNG</span>
                             <span class="tag" data-i18n="tag.reaper">REAPER-style</span>
                         </div>
-                        <button class="btn theme-download" data-theme="moonlit-tavern" data-i18n="btn.downloadJson">Скачать .json</button>
+                        <button class="btn btn--primary theme-download" data-theme="moonlit-tavern" data-i18n="btn.downloadJson">Скачать .json</button>
                     </div>
                 </div>
             </section>
 
             <!-- ====== МОИ РАСШИРЕНИЯ ====== -->
             <section id="extensions" style="margin-top: 60px;">
-                <h2 style="text-align: center;"><span aria-hidden="true">⚙️</span> <span data-i18n="ext.title">Мои Расширения</span></h2>
+                <h2 style="text-align: center;"><span aria-hidden="true">✦</span> <span data-i18n="ext.title">Мои Расширения</span></h2>
                 <p style="text-align: center; color: #b8b8ff; margin-bottom: 30px;" data-i18n="ext.subtitle">Плагины и скрипты для SillyTavern — расширяют функционал таверны.</p>
                 <div class="card-grid" id="extensions-grid">
                     <div class="card ext-card" data-ext="scene-panel">
-                         <img src="img/scenepanel.png" alt="scene-panel" loading="lazy">
+                         <img class="ext-cover" src="img/scenepanel.png" alt="Scene Panel — панель сцены для SillyTavern" loading="lazy" decoding="async">
                         <h3>Scene Panel</h3>
                         <p data-i18n-html="ext.scene.desc">Панель сцены: календарь, место, время, погода, кто рядом, открытые нити. ИИ обновляет тегом <code>[[scene: ...]]</code>.</p>
+                        <p class="install-hint" data-i18n="ext.install.hint">Установка: Extensions → Install extension → вставить скопированную ссылку.</p>
                         <div class="ext-links">
                             <a href="https://github.com/satsvi97/scene-panel" target="_blank" class="btn" data-i18n="btn.github">GitHub</a>
-                            <button class="btn ext-install" data-ext="scene-panel" data-copy="https://github.com/satsvi97/scene-panel" data-i18n="btn.install">Установить</button>
+                            <button class="btn btn--primary ext-install" data-ext="scene-panel" data-copy="https://github.com/satsvi97/scene-panel" data-i18n="btn.install">Установить</button>
                         </div>
                         <div class="ext-tags">
                             <span class="tag" data-i18n="tag.sillytavern">SillyTavern</span>
@@ -239,25 +247,27 @@
                         </div>
                     </div>
                     <div class="card ext-card" data-ext="lorbook-sync">
-                        <img src="img/lorebookpr.png" alt="lorbook-sync" loading="lazy">
+                        <img class="ext-cover" src="img/lorebookpr.png" alt="Lorebook Sync — синхронизация лорбуков с Notion" loading="lazy" decoding="async">
                         <h3 data-i18n="ext.lore.title">Lorebook Sync</h3>
                         <p data-i18n="ext.lore.desc">Синхронизация лорбуков, персонажей, персон и чатов с Notion — у каждой категории своя база.</p>
+                        <p class="install-hint" data-i18n="ext.install.hint">Установка: Extensions → Install extension → вставить скопированную ссылку.</p>
                         <div class="ext-links">
                             <a href="https://github.com/satsvi97/lorebook-sync" target="_blank" class="btn" data-i18n="btn.github">GitHub</a>
-                            <button class="btn ext-install" data-ext="lorbook-sync" data-i18n="btn.install">Установить</button>
+                            <button class="btn btn--primary ext-install" data-ext="lorbook-sync" data-i18n="btn.install">Установить</button>
                         </div>
                         <div class="ext-tags">
                             <span class="tag" data-i18n="tag.sillytavern">SillyTavern</span>
                         </div>
                     </div>
                     <div class="card ext-card" data-ext="devils-night-modes">
-                        <img src="img/dnm.png" alt="devil's-night-modes" loading="lazy">
+                        <img class="ext-cover" src="img/dnm.png" alt="Devil's Night Modes — шесть книжных режимов темы" loading="lazy" decoding="async">
                         <h3>Devil's Night Modes</h3>
                         <p>Шесть книжных режимов по серии «Ночь Дьявола»: Corrupt, Hideaway, Kill Switch, Punk 57, Conclave, Nightfall. Один движок, переключение без перезагрузки, свои сцены, иконки и цитаты.</p>
+                        <p class="install-hint" data-i18n="ext.install.hint">Установка: Extensions → Install extension → вставить скопированную ссылку.</p>
                         <div class="ext-links">
                             <a href="https://github.com/satsvi97/devils-night-modes" target="_blank" class="btn" data-i18n="btn.github">GitHub</a>
                             <a href="https://satsvi97.github.io/devils-night-modes/demo/" target="_blank" class="btn">Демо</a>
-                            <button class="btn ext-install" data-ext="devils-night-modes" data-copy="https://github.com/satsvi97/devils-night-modes" data-i18n="btn.install">Установить</button>
+                            <button class="btn btn--primary ext-install" data-ext="devils-night-modes" data-copy="https://github.com/satsvi97/devils-night-modes" data-i18n="btn.install">Установить</button>
                         </div>
                         <div class="ext-tags">
                             <span class="tag" data-i18n="tag.sillytavern">SillyTavern</span>
@@ -266,17 +276,18 @@
                         </div>
                     </div>
                     <div class="card ext-card" data-ext="magic-aura">
-                        <img src="img/magicaurapr.png" alt="Magic Aura — атмосфера и погода для SillyTavern" loading="lazy">
+                        <img class="ext-cover" src="img/magicaurapr.png" alt="Magic Aura — атмосфера и погода для SillyTavern" loading="lazy" decoding="async">
                         <h3>✦ Magic Aura ✦</h3>
                         <p data-i18n="ext.aura.desc">Атмосфера и погода над чатом: 22 сцены — дождь, снег, пустыня, осенние листья, сакура, град, метель и магия. Слой можно держать под чатом или пустить частицы поверх текста.</p>
                         <div class="theme-note">
                             <span class="theme-note-icon" aria-hidden="true">✦</span>
                             <span data-i18n="ext.aura.note">Вдохновлено Nimbus для Tavo: идея — их, код и ассеты — наши. Сделано с любовью Selena's Tavern.</span>
                         </div>
+                        <p class="install-hint" data-i18n="ext.install.hint">Установка: Extensions → Install extension → вставить скопированную ссылку.</p>
                         <div class="ext-links">
                             <a href="https://github.com/satsvi97/magic-aura" target="_blank" rel="noopener noreferrer" class="btn" data-i18n="btn.github">GitHub</a>
                             <a href="https://satsvi97.github.io/magic-aura/demo/demo.html" target="_blank" rel="noopener noreferrer" class="btn" data-i18n="btn.demo">Демо</a>
-                            <button class="btn ext-install" data-ext="magic-aura" data-copy="https://github.com/satsvi97/magic-aura" data-i18n="btn.install">Установить</button>
+                            <button class="btn btn--primary ext-install" data-ext="magic-aura" data-copy="https://github.com/satsvi97/magic-aura" data-i18n="btn.install">Установить</button>
                         </div>
                         <div class="ext-tags">
                             <span class="tag" data-i18n="tag.sillytavern">SillyTavern</span>
@@ -285,12 +296,13 @@
                         </div>
                     </div>
                     <div class="card ext-card" data-ext="story-book">
-                        <img src="extensions/story-book.jpg" alt="Story Book — переписка SillyTavern в главы книги Notion" loading="lazy">
+                        <img class="ext-cover" src="extensions/story-book.jpg" alt="Story Book — переписка SillyTavern в главы книги Notion" loading="lazy" decoding="async">
                         <h3>✦ Story Book ✦</h3>
                         <p data-i18n="ext.book.desc">Переписка SillyTavern становится книгой в Notion: нарезка на главы по N сообщений, литературная проза выбранной моделью, картинки из чата, обложка и автонарезка во время игры.</p>
+                        <p class="install-hint" data-i18n="ext.install.hint">Установка: Extensions → Install extension → вставить скопированную ссылку.</p>
                         <div class="ext-links">
                             <a href="https://github.com/satsvi97/story-book" target="_blank" rel="noopener noreferrer" class="btn" data-i18n="btn.github">GitHub</a>
-                            <button class="btn ext-install" data-ext="story-book" data-copy="https://github.com/satsvi97/story-book" data-i18n="btn.install">Установить</button>
+                            <button class="btn btn--primary ext-install" data-ext="story-book" data-copy="https://github.com/satsvi97/story-book" data-i18n="btn.install">Установить</button>
                         </div>
                         <div class="ext-tags">
                             <span class="tag" data-i18n="tag.sillytavern">SillyTavern</span>
@@ -299,16 +311,19 @@
                         </div>
                     </div>
                     <div class="card ext-card empty" data-ext="wip">
-                        <div class="empty-icon">⏳</div>
+                        <div class="empty-icon">✦</div>
                         <h3 data-i18n="ext.new.title">Новое расширение</h3>
-                        <p data-i18n="ext.new.desc">Работа в процессе...</p>
+                        <p data-i18n="ext.new.desc">Есть идея? Напиши мне.</p>
+                        <div class="ext-links">
+                            <a href="https://t.me/selenastavern" target="_blank" rel="noopener noreferrer" class="btn btn--ghost" data-i18n="footer.telegram">Мой Telegram</a>
+                        </div>
                     </div>
                 </div>
             </section>
 
             <!-- ====== МОИ ЛОРБУКИ ====== -->
             <section id="lorebooks" style="margin-top: 60px;">
-                <h2 style="text-align: center;"><span aria-hidden="true">📚</span> <span data-i18n="lorebooks.title">Мои Лорбуки</span></h2>
+                <h2 style="text-align: center;"><span aria-hidden="true">✦</span> <span data-i18n="lorebooks.title">Мои Лорбуки</span></h2>
                 <p style="text-align: center; color: #b8b8ff; margin-bottom: 30px;" data-i18n="lorebooks.subtitle">Лорбуки и миры для SillyTavern — персонажи, локации, события и правила.</p>
                 <div class="card-grid" id="lorebooks-grid">
                     <div class="card lorebook-card" data-lorebook="devils-night">
@@ -327,7 +342,7 @@
                         </div>
                         <div class="ext-links">
                             <a href="https://github.com/satsvi97/devils-night-lorebook" target="_blank" rel="noopener noreferrer" class="btn" data-i18n="btn.github">GitHub</a>
-                            <a href="lorebooks/devils-night-lorebook.json" download="devils-night-lorebook.json" class="btn" data-i18n="btn.downloadJson">Скачать .json</a>
+                            <a href="lorebooks/devils-night-lorebook.json" download="devils-night-lorebook.json" class="btn btn--primary" data-i18n="btn.downloadJson">Скачать .json</a>
                         </div>
                     </div>
                     <!-- Следующий лорбук добавим сюда -->
@@ -336,8 +351,8 @@
 
             <!-- ====== МОИ БОТЫ ====== -->
             <section id="bots" style="margin-top: 60px;">
-                <h2 style="text-align: center;"><span aria-hidden="true">🤖</span> <span data-i18n="bots.title">Мои Боты</span></h2>
-                <p style="text-align: center; color: #b8b8ff; margin-bottom: 30px;" data-i18n="bots.subtitle">Персонажи для SillyTavern. Пока пусто — наполняю по мере готовности.</p>
+                <h2 style="text-align: center;"><span aria-hidden="true">✦</span> <span data-i18n="bots.title">Мои Боты</span></h2>
+                <p style="text-align: center; color: #b8b8ff; margin-bottom: 30px;" data-i18n="bots.subtitle">Персонажи, с которыми можно поговорить. Пока один — но он внимательный.</p>
                 <div class="card-grid" id="bots-grid">
                     <div class="card bot-card" data-bot="kian">
                         <img src="img/bot-kian.webp" alt="Kian — психотерапевт из JanitorAI" loading="lazy">
@@ -350,13 +365,8 @@
                             <span class="tag" data-i18n="tag.darkromance">Дарк-роман</span>
                         </div>
                         <div class="ext-links">
-                            <a href="https://janitorai.com/ru/characters/d3118570-f784-47bd-903b-314e8a0ecdc5_character-kian-your-therapist-is-your-stalker" target="_blank" rel="noopener noreferrer" class="btn" data-i18n="btn.openBot">Открыть бота</a>
+                            <a href="https://janitorai.com/ru/characters/d3118570-f784-47bd-903b-314e8a0ecdc5_character-kian-your-therapist-is-your-stalker" target="_blank" rel="noopener noreferrer" class="btn btn--primary" data-i18n="btn.openBot">Открыть бота</a>
                         </div>
-                    </div>
-                    <div class="card bot-card empty" data-bot="new">
-                        <div class="empty-icon">+</div>
-                        <h3 data-i18n="bots.soon.title">Скоро...</h3>
-                        <p data-i18n="bots.soon.desc">Новые персонажи появятся здесь.</p>
                     </div>
                     <div class="card bot-card empty" data-bot="new">
                         <div class="empty-icon">+</div>
