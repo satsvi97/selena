@@ -181,6 +181,14 @@ function initThemeGallery() {
             slidesPerView: 1,
             spaceBetween: 8,
             loop: true,
+            speed: 450,
+            keyboard: { enabled: true, onlyInViewport: true },
+            a11y: {
+                enabled: true,
+                prevSlideMessage: 'Previous slide',
+                nextSlideMessage: 'Next slide',
+                paginationBulletMessage: 'Go to slide {{index}}'
+            },
             pagination: {
                 el: el.querySelector('.swiper-pagination'),
                 clickable: true,
@@ -260,7 +268,7 @@ function initCopyInstall() {
                     ta.remove();
                 }
                 btn.classList.add('is-copied');
-                btn.textContent = '✓';
+                btn.textContent = '✓ Copied';
                 setTimeout(() => {
                     btn.classList.remove('is-copied');
                     btn.textContent = restoreText;
@@ -310,6 +318,40 @@ function initFog() {
     update();
 }
 
+
+// Тихое появление карточек и золотое свечение за курсором.
+// Один эффект, в палитре таверны, и полное уважение к reduced-motion.
+function initRevealAndSpotlight() {
+    const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const cards = document.querySelectorAll('.card-grid > .card');
+    if (!cards.length) return;
+
+    if (!reduced && 'IntersectionObserver' in window) {
+        cards.forEach((card) => card.classList.add('reveal'));
+        const io = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    io.unobserve(entry.target);
+                }
+            });
+        }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+        cards.forEach((card) => io.observe(card));
+    }
+
+    if (reduced || !window.matchMedia || !window.matchMedia('(hover: hover)').matches) return;
+    cards.forEach((card) => {
+        card.addEventListener('pointermove', (e) => {
+            const rect = card.getBoundingClientRect();
+            card.style.setProperty('--spot-x', ((e.clientX - rect.left) / rect.width * 100).toFixed(1) + '%');
+            card.style.setProperty('--spot-y', ((e.clientY - rect.top) / rect.height * 100).toFixed(1) + '%');
+        }, { passive: true });
+        card.addEventListener('pointerleave', () => {
+            card.style.setProperty('--spot-y', '-20%');
+        }, { passive: true });
+    });
+}
+
 function initAll() {
     initDust();
     initSwiper();
@@ -318,6 +360,7 @@ function initAll() {
     initCopyInstall();
     initArchiveToc();
     initFog();
+    initRevealAndSpotlight();
 }
 
 if (document.readyState === 'loading') {
